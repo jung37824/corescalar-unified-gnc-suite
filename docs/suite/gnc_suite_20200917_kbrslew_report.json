@@ -1,0 +1,964 @@
+{
+  "suite_version": "1.1.1",
+  "dataset": "GRACE-FO C/D 2020-09-17 (DOY 261, GPS Week 2123, GRACE-C KBR Calibration Slew)",
+  "space_weather": {
+    "Ap_daily": 2,
+    "F10.7": 70.4
+  },
+  "baseline_km_mean": 170.396,
+  "core_immutability_sha256": "27/27 MATCH",
+  "total_3engine_heap_calls": 0,
+  "dataset_manifest_summary": {
+    "antex": "igs14.atx",
+    "esa_final_products": "ESA0MGNFIN_2020261/2020262",
+    "cnes_rts_products": "cnt21234 / cnt21235",
+    "kbr_slew_windows": {
+      "nadir_dev_gt_1deg_epochs": 6601,
+      "num_windows": 17,
+      "main_block_1": {
+        "t_rel_s": [
+          19985,
+          24147
+        ],
+        "duration_s": 4162,
+        "max_deg": 3.83
+      },
+      "main_block_2": {
+        "t_rel_s": [
+          31383,
+          35359
+        ],
+        "duration_s": 3976,
+        "max_deg": 2.35
+      }
+    }
+  },
+  "leo_rtod_and_oisl": {
+    "date": "2020-09-17",
+    "tag": "20200917",
+    "leo": {
+      "s1a_pro_C": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.06208,
+        "rms_r_m": 0.0386,
+        "rms_t_m": 0.03457,
+        "rms_n_m": 0.03418,
+        "p95_3d_m": 0.10773,
+        "max_3d_m": 0.15066,
+        "quarters_rms_3d_m": [
+          0.08482,
+          0.05342,
+          0.05169,
+          0.05323
+        ],
+        "slew_window_rms_3d_m": 0.04714,
+        "quiet_window_rms_3d_m": 0.06345
+      },
+      "s1a_pro_D": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.06882,
+        "rms_r_m": 0.03892,
+        "rms_t_m": 0.03398,
+        "rms_n_m": 0.04546,
+        "p95_3d_m": 0.11159,
+        "max_3d_m": 0.20002,
+        "quarters_rms_3d_m": [
+          0.09176,
+          0.05325,
+          0.06663,
+          0.05836
+        ],
+        "slew_window_rms_3d_m": 0.05625,
+        "quiet_window_rms_3d_m": 0.07001
+      },
+      "s2_rts_C": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.08225,
+        "rms_r_m": 0.05276,
+        "rms_t_m": 0.05104,
+        "rms_n_m": 0.0371,
+        "p95_3d_m": 0.14748,
+        "max_3d_m": 0.22439,
+        "quarters_rms_3d_m": [
+          0.10509,
+          0.05661,
+          0.06892,
+          0.09077
+        ],
+        "slew_window_rms_3d_m": 0.05075,
+        "quiet_window_rms_3d_m": 0.08488
+      },
+      "s2_rts_D": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.08438,
+        "rms_r_m": 0.05231,
+        "rms_t_m": 0.04963,
+        "rms_n_m": 0.04383,
+        "p95_3d_m": 0.13808,
+        "max_3d_m": 0.21912,
+        "quarters_rms_3d_m": [
+          0.10126,
+          0.05939,
+          0.07321,
+          0.09733
+        ],
+        "slew_window_rms_3d_m": 0.04831,
+        "quiet_window_rms_3d_m": 0.08731
+      },
+      "s5_lite_C": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.60083,
+        "rms_r_m": 0.3707,
+        "rms_t_m": 0.3186,
+        "rms_n_m": 0.34938,
+        "p95_3d_m": 0.96247,
+        "max_3d_m": 3.12019,
+        "quarters_rms_3d_m": [
+          0.60778,
+          0.55621,
+          0.74749,
+          0.45477
+        ],
+        "slew_window_rms_3d_m": 0.59529,
+        "quiet_window_rms_3d_m": 0.60141
+      },
+      "s5_lite_D": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.52452,
+        "rms_r_m": 0.35472,
+        "rms_t_m": 0.32519,
+        "rms_n_m": 0.20866,
+        "p95_3d_m": 0.89723,
+        "max_3d_m": 2.99855,
+        "quarters_rms_3d_m": [
+          0.63344,
+          0.50501,
+          0.53578,
+          0.40296
+        ],
+        "slew_window_rms_3d_m": 0.46779,
+        "quiet_window_rms_3d_m": 0.53012
+      },
+      "s1a_pro_C_noatt": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.52321,
+        "rms_r_m": 0.04045,
+        "rms_t_m": 0.52042,
+        "rms_n_m": 0.03568,
+        "p95_3d_m": 0.58065,
+        "max_3d_m": 0.61375,
+        "quarters_rms_3d_m": [
+          0.51857,
+          0.52244,
+          0.52047,
+          0.53108
+        ],
+        "slew_window_rms_3d_m": 0.52927,
+        "quiet_window_rms_3d_m": 0.52257
+      }
+    },
+    "oisl": {
+      "status": "AVAILABLE",
+      "lri_total": 34447,
+      "lri_excluded_qualflg": 4,
+      "lri_excluded_pct": 0.0116,
+      "gni1b_truth": {
+        "label": "GNI1B_20200917",
+        "epochs_evaluated": 34443,
+        "epochs_skipped_qualflg": 4,
+        "baseline_km": {
+          "mean": 170.40898428592865,
+          "min": 170.08352523968196,
+          "max": 170.80082649924088
+        },
+        "shapiro_earth_delay_mm": {
+          "mean": 0.2199229214498604,
+          "min": 0.21950591656255602,
+          "max": 0.22037278874485672
+        },
+        "point_ahead_angle_urad": {
+          "mean": 1.2591448007299575,
+          "max": 1.2624337948824464
+        },
+        "residuals_mps": {
+          "inst_geom_vs_lri_corr": {
+            "rms": 3.752550471573896e-06,
+            "mean": 3.0433182952872014e-08,
+            "std": 3.752427062993341e-06,
+            "p95_abs": 7.794308909291058e-06,
+            "max_abs": 1.3830526162272871e-05
+          },
+          "oisl_rel_on_2way_vs_lri_raw": {
+            "rms": 3.724784962416594e-06,
+            "mean": 8.481774033970853e-08,
+            "std": 3.7238191372794214e-06,
+            "p95_abs": 7.67389238974236e-06,
+            "max_abs": 1.4200549056792022e-05
+          },
+          "oisl_rel_off_2way_vs_lri_raw": {
+            "rms": 3.7247539251710383e-06,
+            "mean": 8.489223657459384e-08,
+            "std": 3.7237863944171695e-06,
+            "p95_abs": 7.673519516177001e-06,
+            "max_abs": 1.4199946633014493e-05
+          },
+          "oisl_rel_on_1way_vs_lri_raw": {
+            "rms": 3.729453685808011e-06,
+            "mean": 8.055243613633984e-08,
+            "std": 3.7285836586590704e-06,
+            "p95_abs": 7.636375576175469e-06,
+            "max_abs": 1.4111274058176138e-05
+          },
+          "oisl_rel_off_1way_vs_lri_raw": {
+            "rms": 4.224583329428378e-06,
+            "mean": 1.7527114028225246e-07,
+            "std": 4.220945905205173e-06,
+            "p95_abs": 8.801307165201551e-06,
+            "max_abs": 1.3207751012850322e-05
+          }
+        },
+        "relativistic_on_minus_off_mps": {
+          "two_way_total": {
+            "rms": 4.66818673995613e-10,
+            "mean": -7.449623488531775e-11,
+            "std": 4.608361806313975e-10,
+            "p95_abs": 9.184706717402233e-10,
+            "max_abs": 9.710347526059593e-10
+          },
+          "one_way_total": {
+            "rms": 2.056665848913668e-06,
+            "mean": -9.471870414591269e-08,
+            "std": 2.0544835801662418e-06,
+            "p95_abs": 3.5022653779373525e-06,
+            "max_abs": 3.842296398465228e-06
+          },
+          "kin2_1way": {
+            "rms": 3.171685587022709e-06,
+            "mean": -3.102857136814228e-07,
+            "std": 3.1564714855060547e-06,
+            "p95_abs": 4.4244270367885154e-06,
+            "max_abs": 4.473555498638602e-06
+          },
+          "grav_redshift_1way": {
+            "rms": 4.481424645015767e-06,
+            "mean": 4.253294188758811e-07,
+            "std": 4.461195101583588e-06,
+            "p95_abs": 7.775962478017146e-06,
+            "max_abs": 8.143222620650187e-06
+          },
+          "shapiro_rate_1way": {
+            "rms": 3.1787777645328076e-10,
+            "mean": 3.0342735924161236e-11,
+            "std": 3.164262933757537e-10,
+            "p95_abs": 4.907008018685101e-10,
+            "max_abs": 5.155935620803208e-10
+          }
+        },
+        "lighttime_corr_model_minus_jpl_mm": {
+          "rms": 0.15733754517966494,
+          "mean": -0.016276934142533905,
+          "std": 0.15649333704053575,
+          "p95_abs": 0.27216256127290234,
+          "max_abs": 0.28089812773108974
+        },
+        "cpu_us_2way_4calls": {
+          "avg": 15.763968961182533,
+          "p95": 16.93600006547058,
+          "max": 1240.939000126673
+        }
+      },
+      "s1a_oracle": {
+        "label": "S1A_20200917",
+        "epochs_evaluated": 6889,
+        "epochs_skipped_qualflg": 4,
+        "baseline_km": {
+          "mean": 170.40902496383703,
+          "min": 170.08346944566355,
+          "max": 170.80085515881234
+        },
+        "shapiro_earth_delay_mm": {
+          "mean": 0.2199229565737431,
+          "min": 0.21950591687502277,
+          "max": 0.22037277903663868
+        },
+        "point_ahead_angle_urad": {
+          "mean": 1.2589625499306472,
+          "max": 1.262433738963917
+        },
+        "residuals_mps": {
+          "inst_geom_vs_lri_corr": {
+            "rms": 0.0014105765799878522,
+            "mean": 2.4590024546772513e-05,
+            "std": 0.00141036222960735,
+            "p95_abs": 7.816217832968808e-05,
+            "max_abs": 0.10745853502387209
+          },
+          "oisl_rel_on_2way_vs_lri_raw": {
+            "rms": 0.0014105741448916485,
+            "mean": 2.4644280930527423e-05,
+            "std": 0.0014103588471216194,
+            "p95_abs": 7.829559558684548e-05,
+            "max_abs": 0.1074582711056561
+          },
+          "oisl_rel_off_2way_vs_lri_raw": {
+            "rms": 0.0014105741442749689,
+            "mean": 2.464435541745334e-05,
+            "std": 0.0014103588452032765,
+            "p95_abs": 7.829530902545558e-05,
+            "max_abs": 0.1074582711056561
+          },
+          "oisl_rel_on_1way_vs_lri_raw": {
+            "rms": 0.0014099167851827912,
+            "mean": 2.463136042918415e-05,
+            "std": 0.0014097016128328665,
+            "p95_abs": 7.842779610796879e-05,
+            "max_abs": 0.1073988091153559
+          },
+          "oisl_rel_off_1way_vs_lri_raw": {
+            "rms": 0.0014099287024675216,
+            "mean": 2.4726516237372105e-05,
+            "std": 0.001409711866104741,
+            "p95_abs": 7.784460564622674e-05,
+            "max_abs": 0.10739976278871687
+          }
+        },
+        "relativistic_on_minus_off_mps": {
+          "two_way_total": {
+            "rms": 4.667786880370636e-10,
+            "mean": -7.448692591360137e-11,
+            "std": 4.6079718040971564e-10,
+            "p95_abs": 9.176824522505454e-10,
+            "max_abs": 9.693245650588267e-10
+          },
+          "one_way_total": {
+            "rms": 2.0566421907410398e-06,
+            "mean": -9.51558081879631e-08,
+            "std": 2.0544396980452358e-06,
+            "p95_abs": 3.5030416764003643e-06,
+            "max_abs": 3.8423019406326475e-06
+          },
+          "kin2_1way": {
+            "rms": 3.1713749195373492e-06,
+            "mean": -3.10238877777497e-07,
+            "std": 3.156163924606244e-06,
+            "p95_abs": 4.424633879053965e-06,
+            "max_abs": 4.473891900492758e-06
+          },
+          "grav_redshift_1way": {
+            "rms": 4.48127757732221e-06,
+            "mean": 4.248748978932484e-07,
+            "std": 4.461090678987708e-06,
+            "p95_abs": 7.77673474019036e-06,
+            "max_abs": 8.14434626449093e-06
+          },
+          "shapiro_rate_1way": {
+            "rms": 3.1785083651130266e-10,
+            "mean": 3.0323638698733446e-11,
+            "std": 3.164010606919697e-10,
+            "p95_abs": 4.907398700143732e-10,
+            "max_abs": 5.155977840766874e-10
+          }
+        },
+        "lighttime_corr_model_minus_jpl_mm": {
+          "rms": 0.1573379626788621,
+          "mean": -0.016244685481659183,
+          "std": 0.156497107620355,
+          "p95_abs": 0.2721543682115949,
+          "max_abs": 0.2808980986272593
+        },
+        "cpu_us_2way_4calls": {
+          "avg": 15.460226734697994,
+          "p95": 16.483399849676058,
+          "max": 62.35899945750134
+        }
+      }
+    },
+    "suite4_orb2_csv": {
+      "rows": 571,
+      "min_km": 170.094,
+      "mean_km": 170.367,
+      "max_km": 170.745
+    }
+  },
+  "oisl_primary_metric_note": "Primary OISL metric for 2020-09-17 is real LRI1B_Y (qualflg==00000000, n=34,443 valid; n=33,989 for t>=900s) 2-Way RMS [um/s]. OISL vs GNI1B difference is labeled secondary.",
+  "gate_c_ablation_1b_s3": {
+    "s1a_C_3d_m": 0.06208,
+    "s1a_D_3d_m": 0.06882,
+    "s1b_C": {
+      "n_ss": 8550,
+      "rms_3d_m": 0.06208,
+      "rms_r_m": 0.0386,
+      "rms_t_m": 0.03457,
+      "rms_n_m": 0.03418,
+      "p95_3d_m": 0.10773,
+      "max_3d_m": 0.15065,
+      "quarters_rms_3d_m": [
+        0.08482,
+        0.05342,
+        0.0517,
+        0.05323
+      ]
+    },
+    "s1b_C_delta_mm": 0.0,
+    "s1b_D": {
+      "n_ss": 8550,
+      "rms_3d_m": 0.06882,
+      "rms_r_m": 0.03892,
+      "rms_t_m": 0.03398,
+      "rms_n_m": 0.04546,
+      "p95_3d_m": 0.11158,
+      "max_3d_m": 0.2,
+      "quarters_rms_3d_m": [
+        0.09175,
+        0.05325,
+        0.06663,
+        0.05836
+      ]
+    },
+    "s1b_D_delta_mm": 0.0,
+    "s3_fdir_C": {
+      "n_ss": 8550,
+      "rms_3d_m": 0.06208,
+      "rms_r_m": 0.0386,
+      "rms_t_m": 0.03457,
+      "rms_n_m": 0.03418,
+      "p95_3d_m": 0.10773,
+      "max_3d_m": 0.15065,
+      "quarters_rms_3d_m": [
+        0.08482,
+        0.05342,
+        0.05169,
+        0.05323
+      ]
+    },
+    "s3_fdir_C_delta_mm": 0.0,
+    "kbr_maneuver_3way_ecef_rtn": {
+      "s1a_C_na_2020": {
+        "n": 658,
+        "rms_3d_m": 0.05336703492010939,
+        "rms_r_m": 0.03228252494320677,
+        "rms_t_m": 0.03447114850721181,
+        "rms_n_m": 0.024851939965506883,
+        "p95_3d_m": 0.08741967217363718
+      },
+      "s1a_C_2020_ref": {
+        "n": 658,
+        "rms_3d_m": 0.04675301983633979,
+        "rms_r_m": 0.02680756441824618,
+        "rms_t_m": 0.031463312097710854,
+        "rms_n_m": 0.021846266171151638,
+        "p95_3d_m": 0.07902128890815195
+      },
+      "s1b_C_20200917": {
+        "n": 658,
+        "rms_3d_m": 0.04673848977174008,
+        "rms_r_m": 0.026804721528864008,
+        "rms_t_m": 0.031450371858916186,
+        "rms_n_m": 0.021837294700557567,
+        "p95_3d_m": 0.07902407109080059
+      },
+      "s3_C_20200917": {
+        "n": 658,
+        "rms_3d_m": 0.04675297801653184,
+        "rms_r_m": 0.026807586296560867,
+        "rms_t_m": 0.031463306459967096,
+        "rms_n_m": 0.021846157945344634,
+        "p95_3d_m": 0.07902069563411115
+      },
+      "delta_1b_vs_1a_mm": -0.014530064599706238,
+      "delta_s3_vs_1a_mm": -4.181980794992768e-05
+    },
+    "kbr_maneuver_3way_eci_secondary": {
+      "s1a_C_na_2020": {
+        "n": 658,
+        "rms_3d_m": 0.8008142822720832,
+        "p95_3d_m": 1.0227380113353406
+      },
+      "s1a_C_2020_ref": {
+        "n": 658,
+        "rms_3d_m": 0.7933863609503761,
+        "p95_3d_m": 1.0035037403136964
+      },
+      "s1b_C_20200917": {
+        "n": 658,
+        "rms_3d_m": 0.7933909830650763,
+        "p95_3d_m": 1.003490140403072
+      },
+      "s3_C_20200917": {
+        "n": 658,
+        "rms_3d_m": 0.793386297718303,
+        "p95_3d_m": 1.003504584001463
+      },
+      "delta_1b_vs_1a_mm": 0.004622114700203461,
+      "delta_s3_vs_1a_mm": -6.323207302205702e-05
+    },
+    "oisl_rr_vs_gni1b_secondary_um_s": {
+      "s1a_coupled_um_s": 70.3170892883401,
+      "s1b_coupled_um_s": 36.07193153564378,
+      "s3_fdir_coupled_um_s": 70.316403060289,
+      "delta_1b_vs_1a_um_s": -34.24515775269632,
+      "delta_s3_vs_1a_um_s": -0.0006862280510944174
+    }
+  },
+  "adcs": {
+    "date": "2020-09-17",
+    "mag1b_igrf14_C": {
+      "n_samples": 1440,
+      "mean_deg": 1.1311280808566617,
+      "median_deg": 1.1951532372870037,
+      "rms_deg": 1.2239073215379104,
+      "p95_deg": 1.8575180379536853,
+      "max_deg": 2.3586877895944705,
+      "norm_diff_mean_uT": -0.0012221539866154065,
+      "norm_diff_std_uT": 0.23611786896424672
+    },
+    "adcs_pro_C_24h": {
+      "profile": "ADCS-Pro",
+      "mode": "replay",
+      "dataset": "20200917_C_Pro_24h_v111",
+      "total_epochs": 86399,
+      "steady_state_epochs": 86279,
+      "eclipse_epochs": 26851,
+      "workspace_bytes": 8256,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 16.5399,
+      "att_rms_deg": 0.004594,
+      "att_p95_arcsec": 45.6681,
+      "att_p99_arcsec": 69.4269,
+      "att_max_arcsec": 102.2163,
+      "roll_rms_arcsec": 2.0752,
+      "pitch_rms_arcsec": 12.0371,
+      "yaw_rms_arcsec": 11.1522,
+      "gyroless_entries": 0,
+      "gyroless_switch_s": -1.0,
+      "gyroless_rms_arcsec": 0.0,
+      "gyroless_max_arcsec": 0.0,
+      "dob_rmse_nm": 0.001657333,
+      "rtod_1s_prop_rms_arcsec": 16.448,
+      "fdir_sensor_rejects": 972,
+      "wcet_mean_us": 2.785,
+      "wcet_p50_us": 2.708,
+      "wcet_p99_us": 4.312,
+      "wcet_max_us": 32.947,
+      "st_stride": 10,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 77651,
+      "holdout_rms_arcsec": 16.5964,
+      "holdout_p95_arcsec": 45.8724,
+      "holdout_p99_arcsec": 69.3953,
+      "holdout_max_arcsec": 102.2163,
+      "holdout_roll_rms_arcsec": 2.0941,
+      "holdout_pitch_rms_arcsec": 12.075,
+      "holdout_yaw_rms_arcsec": 11.1914,
+      "st_obs_epochs": 8628,
+      "st_obs_rms_arcsec": 16.0228,
+      "st_obs_p95_arcsec": 44.2008,
+      "gyro_bias_final_dph": [
+        0.0034,
+        0.0025,
+        -0.0025
+      ],
+      "gyro_bias_std_dph": [
+        0.0078,
+        0.0203,
+        0.0152
+      ],
+      "maneuver_stats": {
+        "maneuver_epochs": 6601,
+        "maneuver_rms_arcsec": 38.726321235508,
+        "maneuver_p95_arcsec": 73.3492,
+        "maneuver_max_arcsec": 102.2163,
+        "non_maneuver_rms_arcsec": 13.11433515609539
+      }
+    },
+    "adcs_lite_C_3orb": {
+      "profile": "ADCS-Lite",
+      "mode": "replay",
+      "dataset": "20200917_C_Lite_3orb_v111",
+      "total_epochs": 16981,
+      "steady_state_epochs": 16042,
+      "eclipse_epochs": 5181,
+      "workspace_bytes": 4608,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 4435.6366,
+      "att_rms_deg": 1.232121,
+      "att_p95_arcsec": 8169.0679,
+      "att_p99_arcsec": 10516.8103,
+      "att_max_arcsec": 11096.071,
+      "roll_rms_arcsec": 3197.1167,
+      "pitch_rms_arcsec": 2305.9803,
+      "yaw_rms_arcsec": 2033.6596,
+      "gyroless_entries": 0,
+      "gyroless_switch_s": -1.0,
+      "gyroless_rms_arcsec": 0.0,
+      "gyroless_max_arcsec": 0.0,
+      "dob_rmse_nm": 0.0,
+      "rtod_1s_prop_rms_arcsec": 4438.7968,
+      "fdir_sensor_rejects": 0,
+      "wcet_mean_us": 1.879,
+      "wcet_p50_us": 1.953,
+      "wcet_p99_us": 2.218,
+      "wcet_max_us": 24.569,
+      "st_stride": 1,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 16042,
+      "holdout_rms_arcsec": 4435.6366,
+      "holdout_p95_arcsec": 8169.0679,
+      "holdout_p99_arcsec": 10516.8103,
+      "holdout_max_arcsec": 11096.071,
+      "holdout_roll_rms_arcsec": 3197.1167,
+      "holdout_pitch_rms_arcsec": 2305.9803,
+      "holdout_yaw_rms_arcsec": 2033.6596,
+      "st_obs_epochs": 0,
+      "st_obs_rms_arcsec": 0.0,
+      "st_obs_p95_arcsec": 0.0,
+      "gyro_bias_final_dph": [
+        4.0933,
+        1.9627,
+        -7.5012
+      ],
+      "gyro_bias_std_dph": [
+        3.0937,
+        3.5136,
+        3.8274
+      ]
+    },
+    "adcs_fdir_C_16980s": {
+      "profile": "ADCS-Pro",
+      "mode": "replay",
+      "dataset": "20200917_C_Suite3_FDIR_v111",
+      "total_epochs": 16981,
+      "steady_state_epochs": 16861,
+      "eclipse_epochs": 5181,
+      "workspace_bytes": 8256,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 6.007,
+      "att_rms_deg": 0.001669,
+      "att_p95_arcsec": 10.7667,
+      "att_p99_arcsec": 14.8668,
+      "att_max_arcsec": 286.7613,
+      "roll_rms_arcsec": 4.0084,
+      "pitch_rms_arcsec": 3.1265,
+      "yaw_rms_arcsec": 3.2002,
+      "gyroless_entries": 1,
+      "gyroless_switch_s": 10.0,
+      "gyroless_rms_arcsec": 6.3843,
+      "gyroless_max_arcsec": 26.0014,
+      "dob_rmse_nm": 0.0002022995,
+      "rtod_1s_prop_rms_arcsec": 7.1704,
+      "fdir_sensor_rejects": 0,
+      "wcet_mean_us": 3.698,
+      "wcet_p50_us": 3.72,
+      "wcet_p99_us": 5.918,
+      "wcet_max_us": 34.969,
+      "st_stride": 5,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 13488,
+      "holdout_rms_arcsec": 6.5264,
+      "holdout_p95_arcsec": 11.3424,
+      "holdout_p99_arcsec": 15.4055,
+      "holdout_max_arcsec": 286.7613,
+      "holdout_roll_rms_arcsec": 4.4195,
+      "holdout_pitch_rms_arcsec": 3.3536,
+      "holdout_yaw_rms_arcsec": 3.4372,
+      "st_obs_epochs": 3373,
+      "st_obs_rms_arcsec": 3.1704,
+      "st_obs_p95_arcsec": 5.7324,
+      "gyro_bias_final_dph": [
+        0.0071,
+        -0.0031,
+        -0.0031
+      ],
+      "gyro_bias_std_dph": [
+        0.0036,
+        0.0031,
+        0.0026
+      ]
+    },
+    "adcs_fdir_C_midslew_st5": {
+      "profile": "ADCS-Pro",
+      "mode": "replay",
+      "dataset": "20200917_C_MidSlew_st5_v111",
+      "total_epochs": 16981,
+      "steady_state_epochs": 16861,
+      "eclipse_epochs": 5199,
+      "workspace_bytes": 8256,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 619.7143,
+      "att_rms_deg": 0.172143,
+      "att_p95_arcsec": 51.1256,
+      "att_p99_arcsec": 3984.8029,
+      "att_max_arcsec": 6524.8169,
+      "roll_rms_arcsec": 281.5972,
+      "pitch_rms_arcsec": 471.4172,
+      "yaw_rms_arcsec": 287.2536,
+      "gyroless_entries": 1,
+      "gyroless_switch_s": 10.0,
+      "gyroless_rms_arcsec": 735.9592,
+      "gyroless_max_arcsec": 6524.8169,
+      "dob_rmse_nm": 0.002846514,
+      "rtod_1s_prop_rms_arcsec": 635.0521,
+      "fdir_sensor_rejects": 300,
+      "wcet_mean_us": 3.53,
+      "wcet_p50_us": 3.524,
+      "wcet_p99_us": 5.845,
+      "wcet_max_us": 52.011,
+      "st_stride": 5,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 13488,
+      "holdout_rms_arcsec": 621.485,
+      "holdout_p95_arcsec": 53.2783,
+      "holdout_p99_arcsec": 4033.9305,
+      "holdout_max_arcsec": 6503.6842,
+      "holdout_roll_rms_arcsec": 282.4428,
+      "holdout_pitch_rms_arcsec": 472.7573,
+      "holdout_yaw_rms_arcsec": 288.0454,
+      "st_obs_epochs": 3373,
+      "st_obs_rms_arcsec": 612.5824,
+      "st_obs_p95_arcsec": 44.6324,
+      "gyro_bias_final_dph": [
+        0.0026,
+        -0.1482,
+        -0.0026
+      ],
+      "gyro_bias_std_dph": [
+        0.0049,
+        0.0649,
+        0.0093
+      ]
+    },
+    "adcs_fdir_C_midslew_st1": {
+      "profile": "ADCS-Pro",
+      "mode": "replay",
+      "dataset": "20200917_C_MidSlew_st1_v111",
+      "total_epochs": 16981,
+      "steady_state_epochs": 16861,
+      "eclipse_epochs": 5199,
+      "workspace_bytes": 8256,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 402.9997,
+      "att_rms_deg": 0.111944,
+      "att_p95_arcsec": 17.8121,
+      "att_p99_arcsec": 1886.1267,
+      "att_max_arcsec": 5707.1018,
+      "roll_rms_arcsec": 227.5108,
+      "pitch_rms_arcsec": 307.8545,
+      "yaw_rms_arcsec": 125.9887,
+      "gyroless_entries": 1,
+      "gyroless_switch_s": 2.0,
+      "gyroless_rms_arcsec": 478.6523,
+      "gyroless_max_arcsec": 5707.1018,
+      "dob_rmse_nm": 0.002846727,
+      "rtod_1s_prop_rms_arcsec": 415.4016,
+      "fdir_sensor_rejects": 465,
+      "wcet_mean_us": 4.539,
+      "wcet_p50_us": 4.633,
+      "wcet_p99_us": 5.845,
+      "wcet_max_us": 53.757,
+      "st_stride": 1,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 0,
+      "holdout_rms_arcsec": 0.0,
+      "holdout_p95_arcsec": 0.0,
+      "holdout_p99_arcsec": 0.0,
+      "holdout_max_arcsec": 0.0,
+      "holdout_roll_rms_arcsec": 0.0,
+      "holdout_pitch_rms_arcsec": 0.0,
+      "holdout_yaw_rms_arcsec": 0.0,
+      "st_obs_epochs": 16861,
+      "st_obs_rms_arcsec": 402.9997,
+      "st_obs_p95_arcsec": 17.8121,
+      "gyro_bias_final_dph": [
+        -0.0159,
+        -0.1641,
+        -0.0004
+      ],
+      "gyro_bias_std_dph": [
+        0.0071,
+        0.0833,
+        0.0077
+      ]
+    },
+    "mag1b_igrf14_D": {
+      "n_samples": 1440,
+      "mean_deg": 1.8663218591182402,
+      "median_deg": 2.008979123343933,
+      "rms_deg": 1.9506019321747519,
+      "p95_deg": 2.6748780368137877,
+      "max_deg": 3.2595151258260264,
+      "norm_diff_mean_uT": 0.09511188397012346,
+      "norm_diff_std_uT": 0.7829495810894493
+    },
+    "adcs_pro_D_24h": {
+      "profile": "ADCS-Pro",
+      "mode": "replay",
+      "dataset": "20200917_D_Pro_24h_v111",
+      "total_epochs": 86399,
+      "steady_state_epochs": 86279,
+      "eclipse_epochs": 26875,
+      "workspace_bytes": 8256,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 2.2523,
+      "att_rms_deg": 0.000626,
+      "att_p95_arcsec": 4.3328,
+      "att_p99_arcsec": 5.8465,
+      "att_max_arcsec": 7.696,
+      "roll_rms_arcsec": 0.9076,
+      "pitch_rms_arcsec": 1.4602,
+      "yaw_rms_arcsec": 1.455,
+      "gyroless_entries": 0,
+      "gyroless_switch_s": -1.0,
+      "gyroless_rms_arcsec": 0.0,
+      "gyroless_max_arcsec": 0.0,
+      "dob_rmse_nm": 2.787277e-05,
+      "rtod_1s_prop_rms_arcsec": 2.2695,
+      "fdir_sensor_rejects": 0,
+      "wcet_mean_us": 2.772,
+      "wcet_p50_us": 2.704,
+      "wcet_p99_us": 4.263,
+      "wcet_max_us": 46.792,
+      "st_stride": 10,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 77651,
+      "holdout_rms_arcsec": 2.2599,
+      "holdout_p95_arcsec": 4.3467,
+      "holdout_p99_arcsec": 5.8603,
+      "holdout_max_arcsec": 7.696,
+      "holdout_roll_rms_arcsec": 0.9109,
+      "holdout_pitch_rms_arcsec": 1.4653,
+      "holdout_yaw_rms_arcsec": 1.4596,
+      "st_obs_epochs": 8628,
+      "st_obs_rms_arcsec": 2.1824,
+      "st_obs_p95_arcsec": 4.1512,
+      "gyro_bias_final_dph": [
+        -0.009,
+        0.0001,
+        -0.0003
+      ],
+      "gyro_bias_std_dph": [
+        0.0045,
+        0.0042,
+        0.0045
+      ]
+    },
+    "adcs_lite_D_3orb": {
+      "profile": "ADCS-Lite",
+      "mode": "replay",
+      "dataset": "20200917_D_Lite_3orb_v111",
+      "total_epochs": 16981,
+      "steady_state_epochs": 16019,
+      "eclipse_epochs": 5182,
+      "workspace_bytes": 4608,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 7335.3852,
+      "att_rms_deg": 2.037607,
+      "att_p95_arcsec": 11697.2465,
+      "att_p99_arcsec": 15893.64,
+      "att_max_arcsec": 16175.2348,
+      "roll_rms_arcsec": 3114.8654,
+      "pitch_rms_arcsec": 6018.7225,
+      "yaw_rms_arcsec": 2807.2173,
+      "gyroless_entries": 0,
+      "gyroless_switch_s": -1.0,
+      "gyroless_rms_arcsec": 0.0,
+      "gyroless_max_arcsec": 0.0,
+      "dob_rmse_nm": 0.0,
+      "rtod_1s_prop_rms_arcsec": 7340.2338,
+      "fdir_sensor_rejects": 0,
+      "wcet_mean_us": 1.879,
+      "wcet_p50_us": 1.967,
+      "wcet_p99_us": 2.215,
+      "wcet_max_us": 23.806,
+      "st_stride": 1,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 16019,
+      "holdout_rms_arcsec": 7335.3852,
+      "holdout_p95_arcsec": 11697.2465,
+      "holdout_p99_arcsec": 15893.64,
+      "holdout_max_arcsec": 16175.2348,
+      "holdout_roll_rms_arcsec": 3114.8654,
+      "holdout_pitch_rms_arcsec": 6018.7225,
+      "holdout_yaw_rms_arcsec": 2807.2173,
+      "st_obs_epochs": 0,
+      "st_obs_rms_arcsec": 0.0,
+      "st_obs_p95_arcsec": 0.0,
+      "gyro_bias_final_dph": [
+        1.8231,
+        -11.8,
+        -4.4524
+      ],
+      "gyro_bias_std_dph": [
+        3.5205,
+        9.2792,
+        5.2173
+      ]
+    }
+  },
+  "suite4_pro_closed_loop": {
+    "profile": "Pro",
+    "abi": {
+      "leo": "0x00010100",
+      "oisl": "0x00010000",
+      "adcs": "0x00010100"
+    },
+    "sram_bytes": {
+      "leo": 139712,
+      "adcs": 8256,
+      "oisl": 88,
+      "total": 148056
+    },
+    "total_3engine_heap_calls": 0,
+    "suite4": {
+      "duration_s": 5660,
+      "steps": 56600,
+      "dt_ctrl_s": 0.1,
+      "oisl_pointing_status": "ACTIVE",
+      "oisl_boresight_rms_arcsec": 4.2065,
+      "att_est_rms_arcsec": 2.5422,
+      "occ_torque_spike_nm": 0.003686,
+      "occ_relock_s": 0.1,
+      "occ_relocked": 1,
+      "rtod_05s_lever_arm_rms_mm": 0.005762,
+      "peer_range_km_mean": 170.3693,
+      "shapiro_earth_mm_mean": 0.2199,
+      "paa_urad_mean": 1.2588
+    },
+    "wcet_us": {
+      "leo": {
+        "n": 566,
+        "mean": 87.59,
+        "p95": 139.22,
+        "p99": 155.26,
+        "max": 202.12
+      },
+      "oisl": {
+        "n": 56600,
+        "mean": 0.29,
+        "p95": 0.32,
+        "p99": 0.34,
+        "max": 17.89
+      },
+      "adcs": {
+        "n": 56600,
+        "mean": 2.81,
+        "p95": 3.2,
+        "p99": 3.64,
+        "max": 22.99
+      },
+      "total": {
+        "n": 56600,
+        "mean": 4.84,
+        "p95": 4.46,
+        "p99": 10.39,
+        "max": 220.46
+      }
+    }
+  }
+}

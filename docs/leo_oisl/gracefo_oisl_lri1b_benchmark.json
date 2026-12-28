@@ -1,0 +1,67 @@
+{
+  "benchmark": "CoreScalar OISL Extension Module (libcs_oisl.so, ABI 1.0.0) \u2014 Real GRACE-FO LRI1B & Sync Audit",
+  "date_utc": "2023-06-30",
+  "window_gpst": "00:00:00 - 06:00:00 (6.0 h, 10,801 epochs @ 0.5 Hz)",
+  "optical_carrier_nm": 1064.5,
+  "optical_carrier_thz": 281.63,
+  "binary_stripped_bytes": 22440,
+  "exported_c99_symbols": 5,
+  "core_heap_calls": 0,
+  "real_flight_lri1b_validation": {
+    "baseline_km": {
+      "mean": 170.9294,
+      "min": 170.6194,
+      "max": 171.2835
+    },
+    "earth_shapiro_delay_mm": {
+      "mean": 0.2208,
+      "min": 0.22,
+      "max": 0.2216
+    },
+    "point_ahead_angle_urad": {
+      "mean": 1.2647,
+      "max": 1.2707
+    },
+    "range_rate_residuals_vs_lri1b_umps": {
+      "two_way_rel_on": {
+        "rms": 4.2889,
+        "p95": 7.9801,
+        "max": 16.0251
+      },
+      "one_way_rel_on": {
+        "rms": 4.2753,
+        "p95": 7.8962,
+        "max": 16.0217
+      },
+      "one_way_rel_off_newtonian": {
+        "rms": 7.5592,
+        "p95": 14.8525,
+        "max": 19.0856
+      },
+      "one_way_improvement_pct": -43.44
+    },
+    "gnv1b_vs_gni1b_agreement_digits": 7,
+    "cpu_2way_4calls_us": {
+      "avg": 14.19,
+      "p95": 16.68,
+      "max": 36.92
+    }
+  },
+  "two_way_constellation_sync_audit": {
+    "quasi_simultaneous_25ms_offset": {
+      "cs_sync_err_ps": 0.0,
+      "naive_err_ns": 181.3,
+      "two_way_range_res_um": 0.0
+    },
+    "transponder_50ms_turnaround": {
+      "cs_sync_err_ps": 0.0,
+      "naive_err_ns": 253.7,
+      "two_way_range_res_um": 0.0
+    },
+    "monte_carlo_1000_trials_1ps_jitter_1cm_orbit": {
+      "clock_sync_rms_ps": 0.691,
+      "two_way_range_rms_mm": 0.2188,
+      "avg_latency_us_per_call": 1.632
+    }
+  }
+}

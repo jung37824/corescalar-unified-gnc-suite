@@ -1,0 +1,524 @@
+{
+  "suite_version": "1.1.1",
+  "dataset": "GRACE-FO C/D 2024-05-11 (DOY 132, GPS Week 2313, G5 Gannon Geomagnetic Storm)",
+  "space_weather": {
+    "Ap_daily": 271,
+    "Kp_peak": 9.0,
+    "F10.7": 218.0
+  },
+  "baseline_km_mean": 178.941,
+  "core_immutability_sha256": "27/27 MATCH",
+  "total_3engine_heap_calls": 0,
+  "dataset_manifest_summary": {
+    "antex": "igs20.atx",
+    "esa_final_products": "ESA0MGNFIN_2024132/2024133",
+    "cnes_rts_products": "cnt23136_backup / cnt23140_backup (primary cnt23136 HTTP 404)",
+    "lri1b_y_status": "LRI_OFFLINE_NO_RECORDS"
+  },
+  "leo_rtod_and_oisl": {
+    "date": "2024-05-11",
+    "tag": "20240511",
+    "leo": {
+      "s1a_pro_C": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.05474,
+        "rms_r_m": 0.03503,
+        "rms_t_m": 0.02966,
+        "rms_n_m": 0.02983,
+        "p95_3d_m": 0.08887,
+        "max_3d_m": 0.12286,
+        "quarters_rms_3d_m": [
+          0.05666,
+          0.0446,
+          0.05969,
+          0.05683
+        ]
+      },
+      "s1a_pro_D": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.05853,
+        "rms_r_m": 0.03498,
+        "rms_t_m": 0.02938,
+        "rms_n_m": 0.03659,
+        "p95_3d_m": 0.09092,
+        "max_3d_m": 0.12707,
+        "quarters_rms_3d_m": [
+          0.06032,
+          0.05377,
+          0.06263,
+          0.0571
+        ]
+      },
+      "s2_rts_C": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.10311,
+        "rms_r_m": 0.0802,
+        "rms_t_m": 0.05821,
+        "rms_n_m": 0.02849,
+        "p95_3d_m": 0.19423,
+        "max_3d_m": 0.28172,
+        "quarters_rms_3d_m": [
+          0.10936,
+          0.13823,
+          0.07297,
+          0.07869
+        ]
+      },
+      "s2_rts_D": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.10142,
+        "rms_r_m": 0.07556,
+        "rms_t_m": 0.06053,
+        "rms_n_m": 0.03022,
+        "p95_3d_m": 0.20242,
+        "max_3d_m": 0.29611,
+        "quarters_rms_3d_m": [
+          0.09693,
+          0.14331,
+          0.06597,
+          0.08259
+        ]
+      },
+      "s5_lite_C": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.86947,
+        "rms_r_m": 0.54506,
+        "rms_t_m": 0.4821,
+        "rms_n_m": 0.47588,
+        "p95_3d_m": 1.54029,
+        "max_3d_m": 9.31699,
+        "quarters_rms_3d_m": [
+          1.25188,
+          0.91043,
+          0.63199,
+          0.51204
+        ]
+      },
+      "s5_lite_D": {
+        "n_ss": 8550,
+        "rms_3d_m": 0.82795,
+        "rms_r_m": 0.54894,
+        "rms_t_m": 0.43815,
+        "rms_n_m": 0.43839,
+        "p95_3d_m": 1.53167,
+        "max_3d_m": 5.28596,
+        "quarters_rms_3d_m": [
+          0.99429,
+          0.91068,
+          0.61281,
+          0.74908
+        ]
+      }
+    },
+    "oisl": {
+      "status": "LRI_OFFLINE_NO_RECORDS",
+      "lri_total": 0
+    },
+    "suite4_orb2_csv": {
+      "rows": 571,
+      "min_km": 179.154,
+      "mean_km": 179.375,
+      "max_km": 179.632
+    }
+  },
+  "gate_c_ablation_1b_s3": {
+    "s1a_C_3d_m": 0.05474,
+    "s1a_D_3d_m": 0.05853,
+    "s1b_C": {
+      "n_ss": 8550,
+      "rms_3d_m": 0.05474,
+      "rms_r_m": 0.03503,
+      "rms_t_m": 0.02966,
+      "rms_n_m": 0.02983,
+      "p95_3d_m": 0.08887,
+      "max_3d_m": 0.12286,
+      "quarters_rms_3d_m": [
+        0.05666,
+        0.0446,
+        0.05969,
+        0.05683
+      ]
+    },
+    "s1b_C_delta_mm": 0.0,
+    "s1b_D": {
+      "n_ss": 8550,
+      "rms_3d_m": 0.05853,
+      "rms_r_m": 0.03498,
+      "rms_t_m": 0.02938,
+      "rms_n_m": 0.0366,
+      "p95_3d_m": 0.09092,
+      "max_3d_m": 0.12709,
+      "quarters_rms_3d_m": [
+        0.06032,
+        0.05377,
+        0.06263,
+        0.0571
+      ]
+    },
+    "s1b_D_delta_mm": 0.0,
+    "s3_fdir_C": {
+      "n_ss": 8550,
+      "rms_3d_m": 0.05474,
+      "rms_r_m": 0.03503,
+      "rms_t_m": 0.02966,
+      "rms_n_m": 0.02983,
+      "p95_3d_m": 0.08887,
+      "max_3d_m": 0.12286,
+      "quarters_rms_3d_m": [
+        0.05666,
+        0.0446,
+        0.05969,
+        0.05683
+      ]
+    },
+    "s3_fdir_C_delta_mm": 0.0
+  },
+  "adcs": {
+    "date": "2024-05-11",
+    "mag1b_igrf14_C": {
+      "n_samples": 1440,
+      "mean_deg": 1.3381079161307405,
+      "median_deg": 1.4183670912170872,
+      "rms_deg": 1.4501698249525976,
+      "p95_deg": 2.12942436624926,
+      "max_deg": 4.735970272384907,
+      "norm_diff_mean_uT": -0.048542568966843426,
+      "norm_diff_std_uT": 0.3486958099136973
+    },
+    "adcs_pro_C_24h": {
+      "profile": "ADCS-Pro",
+      "mode": "replay",
+      "dataset": "20240511_C_Pro_24h_v111",
+      "total_epochs": 86399,
+      "steady_state_epochs": 86279,
+      "eclipse_epochs": 13281,
+      "workspace_bytes": 8256,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 1.8647,
+      "att_rms_deg": 0.000518,
+      "att_p95_arcsec": 3.0693,
+      "att_p99_arcsec": 3.9967,
+      "att_max_arcsec": 6.9851,
+      "roll_rms_arcsec": 0.9027,
+      "pitch_rms_arcsec": 1.1325,
+      "yaw_rms_arcsec": 1.1746,
+      "gyroless_entries": 0,
+      "gyroless_switch_s": -1.0,
+      "gyroless_rms_arcsec": 0.0,
+      "gyroless_max_arcsec": 0.0,
+      "dob_rmse_nm": 4.119566e-05,
+      "rtod_1s_prop_rms_arcsec": 1.8846,
+      "fdir_sensor_rejects": 0,
+      "wcet_mean_us": 2.851,
+      "wcet_p50_us": 2.715,
+      "wcet_p99_us": 4.329,
+      "wcet_max_us": 120.609,
+      "st_stride": 10,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 77651,
+      "holdout_rms_arcsec": 1.871,
+      "holdout_p95_arcsec": 3.0795,
+      "holdout_p99_arcsec": 4.0109,
+      "holdout_max_arcsec": 6.9851,
+      "holdout_roll_rms_arcsec": 0.9059,
+      "holdout_pitch_rms_arcsec": 1.1362,
+      "holdout_yaw_rms_arcsec": 1.1786,
+      "st_obs_epochs": 8628,
+      "st_obs_rms_arcsec": 1.8071,
+      "st_obs_p95_arcsec": 2.9972,
+      "gyro_bias_final_dph": [
+        0.003,
+        -0.0006,
+        0.005
+      ],
+      "gyro_bias_std_dph": [
+        0.0059,
+        0.0042,
+        0.0055
+      ]
+    },
+    "adcs_lite_C_3orb": {
+      "profile": "ADCS-Lite",
+      "mode": "replay",
+      "dataset": "20240511_C_Lite_3orb_v111",
+      "total_epochs": 16981,
+      "steady_state_epochs": 16681,
+      "eclipse_epochs": 2397,
+      "workspace_bytes": 4608,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 4846.7879,
+      "att_rms_deg": 1.34633,
+      "att_p95_arcsec": 9029.7431,
+      "att_p99_arcsec": 11227.5539,
+      "att_max_arcsec": 11539.2771,
+      "roll_rms_arcsec": 1696.4189,
+      "pitch_rms_arcsec": 4196.7618,
+      "yaw_rms_arcsec": 1732.2546,
+      "gyroless_entries": 0,
+      "gyroless_switch_s": -1.0,
+      "gyroless_rms_arcsec": 0.0,
+      "gyroless_max_arcsec": 0.0,
+      "dob_rmse_nm": 0.0,
+      "rtod_1s_prop_rms_arcsec": 4852.029,
+      "fdir_sensor_rejects": 0,
+      "wcet_mean_us": 2.013,
+      "wcet_p50_us": 1.981,
+      "wcet_p99_us": 3.015,
+      "wcet_max_us": 152.865,
+      "st_stride": 1,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 16681,
+      "holdout_rms_arcsec": 4846.7879,
+      "holdout_p95_arcsec": 9029.7431,
+      "holdout_p99_arcsec": 11227.5539,
+      "holdout_max_arcsec": 11539.2771,
+      "holdout_roll_rms_arcsec": 1696.4189,
+      "holdout_pitch_rms_arcsec": 4196.7618,
+      "holdout_yaw_rms_arcsec": 1732.2546,
+      "st_obs_epochs": 0,
+      "st_obs_rms_arcsec": 0.0,
+      "st_obs_p95_arcsec": 0.0,
+      "gyro_bias_final_dph": [
+        -2.4521,
+        7.0543,
+        1.1488
+      ],
+      "gyro_bias_std_dph": [
+        3.9117,
+        7.8695,
+        3.2157
+      ]
+    },
+    "adcs_fdir_C_16980s": {
+      "profile": "ADCS-Pro",
+      "mode": "replay",
+      "dataset": "20240511_C_Suite3_FDIR_v111",
+      "total_epochs": 16981,
+      "steady_state_epochs": 16861,
+      "eclipse_epochs": 2397,
+      "workspace_bytes": 8256,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 5.8038,
+      "att_rms_deg": 0.001612,
+      "att_p95_arcsec": 8.5589,
+      "att_p99_arcsec": 12.0297,
+      "att_max_arcsec": 405.3585,
+      "roll_rms_arcsec": 3.8285,
+      "pitch_rms_arcsec": 3.4722,
+      "yaw_rms_arcsec": 2.6402,
+      "gyroless_entries": 1,
+      "gyroless_switch_s": 10.0,
+      "gyroless_rms_arcsec": 5.1606,
+      "gyroless_max_arcsec": 25.1389,
+      "dob_rmse_nm": 2.559181e-05,
+      "rtod_1s_prop_rms_arcsec": 7.0918,
+      "fdir_sensor_rejects": 0,
+      "wcet_mean_us": 3.77,
+      "wcet_p50_us": 3.848,
+      "wcet_p99_us": 6.323,
+      "wcet_max_us": 31.107,
+      "st_stride": 5,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 13488,
+      "holdout_rms_arcsec": 6.3204,
+      "holdout_p95_arcsec": 8.9749,
+      "holdout_p99_arcsec": 12.6519,
+      "holdout_max_arcsec": 405.3585,
+      "holdout_roll_rms_arcsec": 4.2209,
+      "holdout_pitch_rms_arcsec": 3.768,
+      "holdout_yaw_rms_arcsec": 2.8167,
+      "st_obs_epochs": 3373,
+      "st_obs_rms_arcsec": 2.9392,
+      "st_obs_p95_arcsec": 5.3575,
+      "gyro_bias_final_dph": [
+        -0.0066,
+        -0.0074,
+        -0.0031
+      ],
+      "gyro_bias_std_dph": [
+        0.0045,
+        0.0045,
+        0.0022
+      ]
+    },
+    "mag1b_igrf14_D": {
+      "n_samples": 1440,
+      "mean_deg": 2.083681228498526,
+      "median_deg": 2.1728744994856255,
+      "rms_deg": 2.2236414199959356,
+      "p95_deg": 3.367850068748497,
+      "max_deg": 5.3893481350639885,
+      "norm_diff_mean_uT": 0.09614167997668953,
+      "norm_diff_std_uT": 0.8567359964931066
+    },
+    "adcs_pro_D_24h": {
+      "profile": "ADCS-Pro",
+      "mode": "replay",
+      "dataset": "20240511_D_Pro_24h_v111",
+      "total_epochs": 86399,
+      "steady_state_epochs": 86279,
+      "eclipse_epochs": 13261,
+      "workspace_bytes": 8256,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 2.5266,
+      "att_rms_deg": 0.000702,
+      "att_p95_arcsec": 5.0375,
+      "att_p99_arcsec": 6.6445,
+      "att_max_arcsec": 9.626,
+      "roll_rms_arcsec": 0.9246,
+      "pitch_rms_arcsec": 1.6829,
+      "yaw_rms_arcsec": 1.6421,
+      "gyroless_entries": 0,
+      "gyroless_switch_s": -1.0,
+      "gyroless_rms_arcsec": 0.0,
+      "gyroless_max_arcsec": 0.0,
+      "dob_rmse_nm": 5.169011e-05,
+      "rtod_1s_prop_rms_arcsec": 2.5427,
+      "fdir_sensor_rejects": 3,
+      "wcet_mean_us": 2.863,
+      "wcet_p50_us": 2.746,
+      "wcet_p99_us": 4.285,
+      "wcet_max_us": 69.503,
+      "st_stride": 10,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 77651,
+      "holdout_rms_arcsec": 2.5359,
+      "holdout_p95_arcsec": 5.0525,
+      "holdout_p99_arcsec": 6.664,
+      "holdout_max_arcsec": 9.626,
+      "holdout_roll_rms_arcsec": 0.9283,
+      "holdout_pitch_rms_arcsec": 1.6892,
+      "holdout_yaw_rms_arcsec": 1.6478,
+      "st_obs_epochs": 8628,
+      "st_obs_rms_arcsec": 2.4414,
+      "st_obs_p95_arcsec": 4.8747,
+      "gyro_bias_final_dph": [
+        -0.0013,
+        0.0005,
+        -0.0057
+      ],
+      "gyro_bias_std_dph": [
+        0.0054,
+        0.0048,
+        0.0054
+      ]
+    },
+    "adcs_lite_D_3orb": {
+      "profile": "ADCS-Lite",
+      "mode": "replay",
+      "dataset": "20240511_D_Lite_3orb_v111",
+      "total_epochs": 16981,
+      "steady_state_epochs": 16681,
+      "eclipse_epochs": 2399,
+      "workspace_bytes": 4608,
+      "engine_heap_calls": 0,
+      "att_rms_arcsec": 8767.5486,
+      "att_rms_deg": 2.43543,
+      "att_p95_arcsec": 14148.6943,
+      "att_p99_arcsec": 15229.3572,
+      "att_max_arcsec": 16215.7981,
+      "roll_rms_arcsec": 2967.6952,
+      "pitch_rms_arcsec": 7844.7363,
+      "yaw_rms_arcsec": 2553.9786,
+      "gyroless_entries": 0,
+      "gyroless_switch_s": -1.0,
+      "gyroless_rms_arcsec": 0.0,
+      "gyroless_max_arcsec": 0.0,
+      "dob_rmse_nm": 0.0,
+      "rtod_1s_prop_rms_arcsec": 8773.0888,
+      "fdir_sensor_rejects": 304,
+      "wcet_mean_us": 2.065,
+      "wcet_p50_us": 2.087,
+      "wcet_p99_us": 2.253,
+      "wcet_max_us": 32.574,
+      "st_stride": 1,
+      "real_flight_mode": 1,
+      "rw_opt_null": 1,
+      "holdout_epochs": 16681,
+      "holdout_rms_arcsec": 8767.5486,
+      "holdout_p95_arcsec": 14148.6943,
+      "holdout_p99_arcsec": 15229.3572,
+      "holdout_max_arcsec": 16215.7981,
+      "holdout_roll_rms_arcsec": 2967.6952,
+      "holdout_pitch_rms_arcsec": 7844.7363,
+      "holdout_yaw_rms_arcsec": 2553.9786,
+      "st_obs_epochs": 0,
+      "st_obs_rms_arcsec": 0.0,
+      "st_obs_p95_arcsec": 0.0,
+      "gyro_bias_final_dph": [
+        1.4706,
+        -4.6392,
+        0.5984
+      ],
+      "gyro_bias_std_dph": [
+        5.0773,
+        11.2314,
+        3.4999
+      ]
+    }
+  },
+  "suite4_pro_closed_loop": {
+    "profile": "Pro",
+    "abi": {
+      "leo": "0x00010100",
+      "oisl": "0x00010000",
+      "adcs": "0x00010100"
+    },
+    "sram_bytes": {
+      "leo": 139712,
+      "adcs": 8256,
+      "oisl": 88,
+      "total": 148056
+    },
+    "total_3engine_heap_calls": 0,
+    "suite4": {
+      "duration_s": 5660,
+      "steps": 56600,
+      "dt_ctrl_s": 0.1,
+      "oisl_pointing_status": "ACTIVE",
+      "oisl_boresight_rms_arcsec": 4.249,
+      "att_est_rms_arcsec": 2.5597,
+      "occ_torque_spike_nm": 0.003625,
+      "occ_relock_s": 0.1,
+      "occ_relocked": 1,
+      "rtod_05s_lever_arm_rms_mm": 0.005767,
+      "peer_range_km_mean": 179.3739,
+      "shapiro_earth_mm_mean": 0.232,
+      "paa_urad_mean": 1.3296
+    },
+    "wcet_us": {
+      "leo": {
+        "n": 566,
+        "mean": 54.34,
+        "p95": 138.31,
+        "p99": 153.31,
+        "max": 173.03
+      },
+      "oisl": {
+        "n": 56600,
+        "mean": 0.3,
+        "p95": 0.33,
+        "p99": 0.36,
+        "max": 9.77
+      },
+      "adcs": {
+        "n": 56600,
+        "mean": 2.85,
+        "p95": 3.31,
+        "p99": 3.69,
+        "max": 25.42
+      },
+      "total": {
+        "n": 56600,
+        "mean": 4.57,
+        "p95": 4.7,
+        "p99": 8.39,
+        "max": 178.59
+      }
+    }
+  }
+}

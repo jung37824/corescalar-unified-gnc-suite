@@ -1,0 +1,21 @@
+{
+  "benchmark": "CoreScalar LEO RTOD v1.1 \u2014 Synthetic Full-Orbit & Fault-Tolerance Stress Audit",
+  "orbit_regime": "500 km LEO, 95-min full orbit (1,140 epochs @ 5 s) + 7 automated unit/regression test suites",
+  "regression_suites_passed": "7 / 7 (100%)",
+  "zero_heap_verified": true,
+  "stress_events": {
+    "gnss_outage_300s_clock_coasting": {
+      "rel_clock_on_drift_m": 0.02,
+      "rel_clock_off_drift_m": 0.71,
+      "improvement_factor": "35.5x (synthetic full-orbit) / 6.3x (elliptical e=0.04)"
+    },
+    "fault_injection_50m_code_outlier_plus_15cyc_slip": {
+      "pro_post_fault_3d_rms_m": 0.016,
+      "lite_post_fault_3d_rms_m": 0.349
+    },
+    "impulsive_orbit_maneuver_5_mps_burn": {
+      "recovery_time_s": 5.0,
+      "post_burn_3d_rms_m": 0.0073
+    }
+  }
+}

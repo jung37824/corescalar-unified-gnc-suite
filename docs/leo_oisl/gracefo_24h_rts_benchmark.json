@@ -1,0 +1,194 @@
+{
+  "benchmark": "CoreScalar LEO RTOD v1.1 \u2014 24-Hour Continuous Real-Flight & Live IGS-RTS (SSR) Benchmark",
+  "vendor": "CoreScalar Inc.",
+  "mission": "GRACE-FO C (GFZ ISDC Level-1B RL04)",
+  "date_utc": "2023-06-30",
+  "window_gpst": "00:00:00 - 23:59:50 GPST (15.3 orbits, 8,640 nominal epochs @ 10 s)",
+  "compiler_flags": "gcc -O3 -std=c99 -Wall -Wextra -Werror -fno-fast-math",
+  "zero_heap_verified": true,
+  "data_completeness_24h": {
+    "nominal_epochs_10s": 8640,
+    "gps1b_observed_epochs": 8563,
+    "real_receiver_outage_epochs": 77,
+    "real_receiver_outage_window_gpst": "17:16:50 - 17:29:50 GPST (780 s / 13 min single gap)",
+    "sca1b_attitude_epochs": 8640,
+    "gnv1b_truth_epochs": 8640,
+    "satellites_per_epoch": {
+      "min": 2,
+      "p5": 7.0,
+      "mean": 8.86,
+      "max": 11
+    },
+    "next_day_doy182_boundary_stitched": true
+  },
+  "public_dataset_provenance": {
+    "gracefo_rl04": "https://isdc-data.gfz.de/grace-fo/Level-1B/JPL/INSTRUMENT/RL04/2023/",
+    "gravity_field": "ICGEM GGM05S (degree 60x60 Pro / 10x10 Lite)",
+    "igs_final": "ESA0MGNFIN_2023181/182 (5-min SP3 + 30-s CLK) + IGS20 ANTEX",
+    "realtime_ssr_archive": {
+      "provider": "CNES Real-Time NAV Service (PPP-WIZARD)",
+      "url": "http://www.ppp-wizard.net/products/REAL_TIME/",
+      "files": [
+        "cnt22685.sp3.gz",
+        "cnt22685.clk.gz",
+        "cnt22686.sp3.gz",
+        "cnt22686.clk.gz"
+      ],
+      "synthetic_noise_added": false,
+      "crosscheck_vs_esa_final_73282_samples": {
+        "orbit_3d_rms_m": 0.0779,
+        "clock_demeaned_std_m": 1.2504,
+        "sisre_m": 1.246
+      }
+    },
+    "gps_brdc": [
+      "brdc1810.23n",
+      "brdc1820.23n"
+    ]
+  },
+  "wcet_note": "Single offline playback WCET spike (87-88 ms for Pro 60x60) occurs exclusively on the single epoch resuming after GRACE-FO's real 780 s (13 min) GPS1B outage when batch-integrating 78x nominal 10 s intervals in one call. Under fixed-rate RTOS stepping (calling step_epoch every tick during outages), single-tick execution remains bounded by nominal P99 (<= 1.46 ms Pro / <= 0.16 ms Lite).",
+  "scenarios_24h_steady_state_t900s": {
+    "R1_Pro_60x60_IGS_Final_ANTEX": {
+      "edition": "LEO-Pro",
+      "obs_mode": "Dual-Freq IF (L1/L2)",
+      "gravity": "60x60",
+      "ephemeris": "ESA IGS Final (SP3 + 30s CLK) + IGS20 ANTEX",
+      "rms_3d_m": 0.0513,
+      "rms_r_m": 0.0291,
+      "rms_t_m": 0.0347,
+      "rms_n_m": 0.0241,
+      "mean_r_m": -0.0047,
+      "p95_3d_m": 0.0864,
+      "max_3d_m": 0.1798,
+      "convergence_time_s": 90.0,
+      "convergence_thresh_m": 1.0,
+      "latency_avg_us": 1278.2,
+      "latency_p95_us": 1406.1,
+      "latency_p99_us": 1464.2,
+      "latency_gap780s_wcet_us": 88430.1,
+      "static_sram_bytes": 139712,
+      "os_vm_hwm_kb": 500,
+      "core_heap_calls": 0,
+      "quarterly_3d_rms_m": {
+        "Q1_0_6h": 0.0499,
+        "Q2_6_12h": 0.0514,
+        "Q3_12_18h_incl_13m_gap": 0.0592,
+        "Q4_18_24h": 0.0439
+      }
+    },
+    "R2_Pro_60x60_CNES_Live_IGS_RTS": {
+      "edition": "LEO-Pro",
+      "obs_mode": "Dual-Freq IF (L1/L2)",
+      "gravity": "60x60",
+      "ephemeris": "CNES Real-Time IGS-RTS (cnt22685/86, 5s SSR clock)",
+      "rms_3d_m": 0.0894,
+      "rms_r_m": 0.0591,
+      "rms_t_m": 0.0583,
+      "rms_n_m": 0.0331,
+      "mean_r_m": -0.0105,
+      "p95_3d_m": 0.1534,
+      "max_3d_m": 0.2436,
+      "convergence_time_s": 40.0,
+      "convergence_thresh_m": 1.0,
+      "latency_avg_us": 1264.5,
+      "latency_p95_us": 1402.5,
+      "latency_p99_us": 1429.3,
+      "latency_gap780s_wcet_us": 87208.2,
+      "static_sram_bytes": 139712,
+      "os_vm_hwm_kb": 500,
+      "core_heap_calls": 0,
+      "quarterly_3d_rms_m": {
+        "Q1_0_6h": 0.1019,
+        "Q2_6_12h": 0.0789,
+        "Q3_12_18h_incl_13m_gap": 0.0998,
+        "Q4_18_24h": 0.0746
+      }
+    },
+    "R3_Pro_60x60_GPS_BRDC_Autonomous": {
+      "edition": "LEO-Pro",
+      "obs_mode": "Dual-Freq IF (L1/L2)",
+      "gravity": "60x60",
+      "ephemeris": "GPS Broadcast (brdc1810/1820.23n, zero ground link)",
+      "rms_3d_m": 0.8897,
+      "rms_r_m": 0.4905,
+      "rms_t_m": 0.7178,
+      "rms_n_m": 0.1891,
+      "mean_r_m": -0.1532,
+      "p95_3d_m": 1.723,
+      "max_3d_m": 2.3026,
+      "convergence_time_s": 140.0,
+      "convergence_thresh_m": 1.5,
+      "latency_avg_us": 357.4,
+      "latency_p95_us": 401.8,
+      "latency_p99_us": 414.9,
+      "latency_gap780s_wcet_us": 17057.1,
+      "static_sram_bytes": 139712,
+      "os_vm_hwm_kb": 500,
+      "core_heap_calls": 0,
+      "quarterly_3d_rms_m": {
+        "Q1_0_6h": 0.8675,
+        "Q2_6_12h": 0.9843,
+        "Q3_12_18h_incl_13m_gap": 0.9018,
+        "Q4_18_24h": 0.7941
+      }
+    },
+    "R4_Lite_10x10_CNES_Live_IGS_RTS": {
+      "edition": "LEO-Lite (<64 KB SRAM)",
+      "obs_mode": "Single-Freq GRAPHIC (L1)",
+      "gravity": "10x10",
+      "ephemeris": "CNES Real-Time IGS-RTS (cnt22685/86, 5s SSR clock)",
+      "rms_3d_m": 0.8347,
+      "rms_3d_t2400s_m": 0.8181,
+      "rms_r_m": 0.5964,
+      "rms_t_m": 0.4445,
+      "rms_n_m": 0.3787,
+      "mean_r_m": -0.3361,
+      "p95_3d_m": 1.4316,
+      "max_3d_m": 2.8038,
+      "convergence_time_s": 2980.0,
+      "convergence_thresh_m": 1.0,
+      "latency_avg_us": 131.9,
+      "latency_p95_us": 150.0,
+      "latency_p99_us": 156.7,
+      "latency_gap780s_wcet_us": 6006.3,
+      "static_sram_bytes": 48256,
+      "os_vm_hwm_kb": 404,
+      "core_heap_calls": 0,
+      "quarterly_3d_rms_m": {
+        "Q1_0_6h": 0.874,
+        "Q2_6_12h": 0.8795,
+        "Q3_12_18h_incl_13m_gap": 0.9138,
+        "Q4_18_24h": 0.6499
+      }
+    },
+    "R5_Lite_10x10_GPS_BRDC_Autonomous": {
+      "edition": "LEO-Lite (<64 KB SRAM)",
+      "obs_mode": "Single-Freq GRAPHIC (L1)",
+      "gravity": "10x10",
+      "ephemeris": "GPS Broadcast (brdc1810/1820.23n, -TGD, zero ground link)",
+      "rms_3d_m": 2.2525,
+      "rms_3d_t2400s_m": 2.2517,
+      "rms_r_m": 1.32,
+      "rms_t_m": 1.3607,
+      "rms_n_m": 1.2165,
+      "mean_r_m": -0.4135,
+      "p95_3d_m": 3.7891,
+      "max_3d_m": 5.1831,
+      "convergence_time_s": null,
+      "convergence_note": "Bounded meter-level steady state (2.25 m 3D RMS)",
+      "latency_avg_us": 76.8,
+      "latency_p95_us": 88.3,
+      "latency_p99_us": 93.8,
+      "latency_gap780s_wcet_us": 1199.7,
+      "static_sram_bytes": 48256,
+      "os_vm_hwm_kb": 412,
+      "core_heap_calls": 0,
+      "quarterly_3d_rms_m": {
+        "Q1_0_6h": 1.7722,
+        "Q2_6_12h": 2.3339,
+        "Q3_12_18h_incl_13m_gap": 2.7462,
+        "Q4_18_24h": 2.0428
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "benchmark": "CoreScalar LEO RTOD \u2014 Real-Flight Physics & Reference Frame Ablation (GRACE-FO C, 2,161 epochs)",
+  "date_utc": "2023-06-30 (00:00 - 06:00 GPST @ 10 s)",
+  "zero_heap_verified": true,
+  "stages": [
+    {
+      "stage": "S1",
+      "label": "v1.0.1 Baseline (40x40)",
+      "rms_3d_m": 0.3946,
+      "rms_r_m": 0.2202,
+      "rms_t_m": 0.2803,
+      "rms_n_m": 0.1692,
+      "p95_3d_m": 0.7468
+    },
+    {
+      "stage": "S2",
+      "label": "+ Solid Earth Tides (40x40)",
+      "rms_3d_m": 0.3751,
+      "rms_r_m": 0.2388,
+      "rms_t_m": 0.2546,
+      "rms_n_m": 0.1374,
+      "p95_3d_m": 0.6244
+    },
+    {
+      "stage": "S3",
+      "label": "+ Phase Wind-up (40x40)",
+      "rms_3d_m": 0.3738,
+      "rms_r_m": 0.2375,
+      "rms_t_m": 0.2522,
+      "rms_n_m": 0.1402,
+      "p95_3d_m": 0.6234
+    },
+    {
+      "stage": "S4",
+      "label": "v1.1 Full Pro (60x60)",
+      "rms_3d_m": 0.2104,
+      "rms_r_m": 0.1832,
+      "rms_t_m": 0.0943,
+      "rms_n_m": 0.0424,
+      "mean_r_m": 0.1489,
+      "p95_3d_m": 0.345
+    },
+    {
+      "stage": "S5",
+      "label": "+ IGS20 TX PCO Alignment",
+      "rms_3d_m": 0.075,
+      "rms_r_m": 0.0517,
+      "rms_t_m": 0.0437,
+      "rms_n_m": 0.0322,
+      "mean_r_m": 0.0349,
+      "p95_3d_m": 0.1188
+    },
+    {
+      "stage": "S6",
+      "label": "+ IGS20 TX Nadir PCV",
+      "rms_3d_m": 0.061,
+      "rms_r_m": 0.0339,
+      "rms_t_m": 0.0404,
+      "rms_n_m": 0.0306,
+      "mean_r_m": -0.0093,
+      "p95_3d_m": 0.1175
+    },
+    {
+      "stage": "S7",
+      "label": "v1.1 Pro Tuned (Final 60x60)",
+      "rms_3d_m": 0.0499,
+      "rms_r_m": 0.0252,
+      "rms_t_m": 0.038,
+      "rms_n_m": 0.0202,
+      "mean_r_m": -0.0054,
+      "p95_3d_m": 0.093
+    }
+  ],
+  "total_3d_rms_reduction_pct": -87.35,
+  "radial_bias_reduction_cm": {
+    "from": 14.89,
+    "to": -0.54
+  }
+}

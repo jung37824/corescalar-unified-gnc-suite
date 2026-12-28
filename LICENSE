@@ -1,0 +1,35 @@
+CoreScalar Unified GNC Suite — Public Verification & Proprietary Notice
+Copyright (c) 2026 CoreScalar Inc. (Kiman Jung). All Rights Reserved.
+
+1. PROPRIETARY INTELLECTUAL PROPERTY & PATENT PENDING
+   The CoreScalar Unified GNC Suite (LEO RTOD v1.1.0, OISL v1.0.0, ADCS v1.1.0,
+   and integration bridge header cs_adcs_gnc_bridge.h), including its binary
+   libraries, algorithms, and architectural designs, is proprietary, patent-pending
+   intellectual property (Patent Pending, Republic of Korea / 대한민국 특허 출원 중)
+   and confidential trade secret of CoreScalar Inc.
+
+2. PERMITTED USE OF PUBLIC REPOSITORY MATERIALS
+   Permission is granted to view, clone, and cite the public benchmark JSON
+   reports, performance charts, documentation, and black-box C99 ABI header
+   files solely for non-commercial technical evaluation, academic citation,
+   and third-party verification of published benchmark claims.
+
+3. BINARY-ONLY DISTRIBUTION & STRICT RESTRICTIONS
+   Source code for the CoreScalar engines is NOT publicly released. Evaluation
+   and commercial builds are provided strictly as encrypted, watermarked binary
+   libraries under a separate written agreement. You may NOT:
+   (a) Reverse engineer, decompile, disassemble, or attempt to extract
+       underlying algorithms or source code from any CoreScalar binary or
+       public interface;
+   (b) Redistribute, sublicense, modify, publish, or create derivative works
+       from any CoreScalar material, evaluation binary, or license key;
+   (c) Deploy any CoreScalar software or header interface in commercial,
+       flight, defense, or production systems without an executed commercial
+       license agreement with CoreScalar Inc.
+
+4. NO WARRANTY
+   All materials in this repository are provided "AS IS" without warranty of
+   any kind, express or implied.
+
+For commercial licensing, flight qualification, or evaluation SDK requests:
+CoreScalar Inc. | https://corescalar.com | k.jung@corescalar.com
